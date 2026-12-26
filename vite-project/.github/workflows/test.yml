@@ -1,8 +1,9 @@
-
 name: test
 
 on:
   push:
+    branches:
+      - feat/ashish/first-push
 
 jobs:
   first-job:
